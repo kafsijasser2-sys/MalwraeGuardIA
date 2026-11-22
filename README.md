@@ -12,9 +12,9 @@
 ## Run log (fill in as you go)
 | Item | Value |
 |---|---|
-| Python version | TODO |
-| OS | TODO |
-| CPU / RAM | TODO |
+| Python version | 3.14.10 |
+| OS | Linux-7.2.15+kali-amd64-x86_64-with-glibc2.43 |
+| CPU / RAM | 12 / 16.5 |
 | Dataset + feature version | EMBER 2018, feature version 2 |
 | Split cut date | TODO (Stage 2) |
 | Train / val sizes | TODO (Stage 2) |
