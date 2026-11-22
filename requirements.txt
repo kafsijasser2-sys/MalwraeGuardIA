@@ -15,10 +15,11 @@ charset-normalizer==3.5.2
 click==8.5.1
 cloudpickle==3.1.3
 comm==0.2.3
-contourpy==1.4.0
+contourpy==1.3.3
 cycler==0.12.1
 debugpy==1.8.22
 defusedxml==0.7.1
+ember @ file:///home/jasser/Projects/IA/ember
 executing==2.3.0
 fastjsonschema==2.22.3
 fonttools==4.68.0
@@ -52,7 +53,9 @@ jupyterlab_pygments==0.3.0
 jupyterlab_server==2.28.1
 kiwisolver==1.5.1
 lark==1.3.1
+lief==0.13.2
 lightgbm==4.7.0
+llvmlite==0.50.0
 MarkupSafe==3.0.4
 matplotlib==3.11.2
 matplotlib-inline==0.2.2
@@ -63,7 +66,9 @@ nbconvert==7.17.2
 nbformat==5.11.1
 nest-asyncio2==1.7.4
 notebook_shim==0.2.4
-numpy==2.5.5
+numba==0.68.1
+numpy==2.4.6
+overrides==7.7.0
 packaging==26.3
 pandas==3.1.1
 pandocfilters==1.5.1
@@ -97,9 +102,9 @@ rfc3986-validator==0.1.1
 rfc3987-syntax==1.1.0
 rpds-py==2026.9.1
 scikit-learn==1.9.1
-scipy==1.18.1
+scipy==1.17.1
 Send2Trash==2.2.0
-shap==0.54.1
+shap==0.51.0
 six==1.17.0
 slicer==0.0.8
 soupsieve==4.1.3
