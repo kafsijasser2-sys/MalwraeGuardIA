@@ -1,6 +1,33 @@
+# Ignore entire dataset locally (keep all files on disk)
 data/
-models/
-.venv/
+
+# Ignore Python cache
 __pycache__/
-*.joblib
-.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ignore virtual environments
+venv/
+.venv/
+env/
+
+# Ignore debug models
+models/*_debug.pkl
+models/Untitled
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore secrets
+.env
+.env.*
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+
